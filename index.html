@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --tw-font-roboto: 'Roboto', sans-serif;
+        }
+
+        .container {
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+    </style>
+
+    <title>Tailwind</title>
+</head>
+
+<body class="font-(family-name:--tw-font-roboto) bg-black">
+
+    <header>
+        <div class="container">
+            <nav class="py-6 flex items-center justify-between">
+                <a href=""><img class="w-20" src="./images/logo.png" alt=""></a>
+
+                <ul class="flex items-center gap-6 text-white">
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">Services</a></li>
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">About</a></li>
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">Сontacts</a></li>
+                </ul>
+            </nav>
+
+            <div class="flex justify-center w-full mb-10">
+                <img class="w-full" src="./images/header__img.png" alt="">
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="grid grid-cols-2 gap-6">
+                <div class="bg-[#F8BC5C] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card1.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+                <div class="bg-[#F8BC5C] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card2.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+                <div class="bg-[#FF6A3A] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card3.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+                <div class="bg-[#F8BC5C] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card4.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+                <div class="bg-[#F8BC5C] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card5.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+                <div class="bg-[#FF6A3A] py-6 px-4 flex flex-col justify-center items-center gap-4 rounded-2xl">
+                    <img src="./images/card6.png" alt="">
+                    <span class="font-bold text-[54px]">SEO</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <nav class="py-6 flex items-center justify-around gap-15">
+                <a href=""><img class="w-20" src="./images/logo.png" alt=""></a>
+
+                <ul class="flex items-center gap-6 text-white">
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">Services</a></li>
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">About</a></li>
+                    <li><a class="hover:text-[#FF6A3A] transition text-2xl" href="">Contacts</a></li>
+                </ul>
+
+                <div class="py-6 flex items-center justify-start gap-15">
+                <img src="./images/insta.png" alt="">
+                <img src="./images/twt.png" alt="">
+            </div>
+
+            <div class="py-6 flex items-center justify-start gap-15 text-white">
+                <p>© 2023 Goose Group <br> Privacy policy</p>
+            </div>
+            </nav>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>
